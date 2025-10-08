@@ -60,6 +60,7 @@ Task management application with CRUD operations using HTML, Bootstrap, JavaScri
 
 ## Certifications
 
+- MERN Full Stack Development - Jspider Hebbal (Ongoing)
 - Full Stack Web Development Bootcamp - Udemy (2024)
 - Java Programming (Foundation Level)
 
